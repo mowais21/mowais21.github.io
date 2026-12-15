@@ -5,6 +5,9 @@
 		<div class="content">
 			{{ partial "head.html" . }}
 			<main>
+				{{- with .Site.Params.subtitle }}
+				<div class="site-description"><p>{{ . | $.Page.RenderString }}</p></div>
+				{{- end }}
 				<article>
 					{{ .Content }}
 				</article>

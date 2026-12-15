@@ -1,6 +1,6 @@
 baseURL: https://mowais21.github.io/
 locale: en-us
-title: My Blog
+title: Owais Thinks
 theme: archie
 
 enableRobotsTXT: true
@@ -9,11 +9,11 @@ pagination:
 
 params:
   env: production
-  description: "Notes and writing."
+  description: "Notes on philosophy, AI, distributed systems and more."
   author: Owais Siddiqui
   # Archie settings
   mode: auto          # auto | toggle | dark
-  subtitle: "Notes and writing."
+  subtitle: "Notes on philosophy, AI, distributed systems and more."
   useCDN: false
   defaultTheme: auto
   ShowReadingTime: true
