@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+	{{ partial "header.html" . }}
+	<body>
+		<div class="content">
+			{{ partial "head.html" . }}
+			<main>
+				<article>
+					{{ .Content }}
+				</article>
+			</main>
+			{{ partial "footer.html" . }}
+		</div>
+	</body>
+</html>

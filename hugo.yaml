@@ -1,4 +1,4 @@
-baseURL: https://mowais21.github.io/blog/
+baseURL: https://mowais21.github.io/
 locale: en-us
 title: My Blog
 theme: archie
@@ -26,12 +26,12 @@ params:
 
 menu:
   main:
-    - name: Posts
+    - name: Blog
       pageRef: /posts
       weight: 10
-    - name: Tags
-      pageRef: /tags
-      weight: 20
+    - name: Resume
+      url: https://drive.google.com/file/d/1CfjpcCP9jV18rFC7qpO3PVpWpsMLyFNv/view
+      weight: 30
 
 markup:
   highlight:
