@@ -1,0 +1,38 @@
+baseURL: https://mowais21.github.io/blog/
+locale: en-us
+title: My Blog
+theme: archie
+
+enableRobotsTXT: true
+pagination:
+  pagerSize: 10
+
+params:
+  env: production
+  description: "Notes and writing."
+  author: Owais Siddiqui
+  # Archie settings
+  mode: auto          # auto | toggle | dark
+  subtitle: "Notes and writing."
+  useCDN: false
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowCodeCopyButtons: true
+  ShowToc: false
+  homeInfoParams:
+    Title: "Hi there 👋"
+    Content: "Welcome to my blog."
+
+menu:
+  main:
+    - name: Posts
+      pageRef: /posts
+      weight: 10
+    - name: Tags
+      pageRef: /tags
+      weight: 20
+
+markup:
+  highlight:
+    noClasses: false
