@@ -26,18 +26,98 @@ svg.banner {
   stroke: var(--color-primary, #dc143c);
 }
 
+/* Dark colors follow the theme toggle (data-theme on <html>). */
+html[data-theme="dark"] .banner-line {
+  stroke: var(--color-text-muted-dark, #dddddd);
+  opacity: 0.6;
+}
+
+html[data-theme="dark"] .banner-accent {
+  stroke: var(--color-primary-dark, #50fa7b);
+}
+
+/* Without JavaScript there is no data-theme: follow the system. */
 @media (prefers-color-scheme: dark) {
-  .banner-line {
+  html:not([data-theme]) .banner-line {
     stroke: var(--color-text-muted-dark, #dddddd);
     opacity: 0.6;
   }
 
-  .banner-accent {
+  html:not([data-theme]) .banner-accent {
     stroke: var(--color-primary-dark, #50fa7b);
   }
 }
 
 /* Header: centered title, no menu (links live on the homepage). */
 header.centered {
+  position: relative;
   justify-content: center;
+  /* Archie stacks the header on narrow screens and aligns it left;
+     center it there too. */
+  align-items: center;
+  text-align: center;
+}
+
+/* Theme toggle: top-right corner, in line with the title. */
+.theme-toggle {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  opacity: 0.75;
+  transition: opacity 0.15s;
+}
+
+.theme-toggle:hover {
+  opacity: 1;
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.theme-toggle[hidden] {
+  display: none;
+}
+
+.theme-toggle svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  max-width: none;
+  max-height: none;
+  max-inline-size: none;
+  max-block-size: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Show the moon in light mode (click for dark), the sun in dark mode. */
+.theme-toggle .icon-sun,
+html[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+html[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+}
+
+/* Footer: centered, to match the header. */
+footer {
+  justify-content: center;
+  text-align: center;
 }
