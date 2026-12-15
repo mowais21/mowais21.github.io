@@ -15,6 +15,8 @@ params:
   mode: auto          # auto | toggle | dark
   subtitle: "Notes on philosophy, AI, distributed systems and more."
   useCDN: false
+  customcss:
+    - css/custom.css
   defaultTheme: auto
   ShowReadingTime: true
   ShowPostNavLinks: true
@@ -23,15 +25,6 @@ params:
   homeInfoParams:
     Title: "Hi there 👋"
     Content: "Welcome to my blog."
-
-menu:
-  main:
-    - name: Blog
-      pageRef: /posts
-      weight: 10
-    - name: Resume
-      url: https://drive.google.com/file/d/1CfjpcCP9jV18rFC7qpO3PVpWpsMLyFNv/view
-      weight: 30
 
 markup:
   highlight:

@@ -1,0 +1,43 @@
+/* Homepage banner (contour lines). */
+
+/* Archie limits every svg to icon size (1rem). Lift that for the banner. */
+svg.banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  max-inline-size: none;
+  max-block-size: none;
+  margin: 1.5rem 0 1rem;
+}
+
+.banner polyline {
+  fill: none;
+  stroke-width: 1.2;
+}
+
+.banner-line {
+  stroke: var(--color-text, #232333);
+  opacity: 0.5;
+}
+
+.banner-accent {
+  stroke: var(--color-primary, #dc143c);
+}
+
+@media (prefers-color-scheme: dark) {
+  .banner-line {
+    stroke: var(--color-text-muted-dark, #dddddd);
+    opacity: 0.6;
+  }
+
+  .banner-accent {
+    stroke: var(--color-primary-dark, #50fa7b);
+  }
+}
+
+/* Header: centered title, no menu (links live on the homepage). */
+header.centered {
+  justify-content: center;
+}
